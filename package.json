@@ -1,0 +1,21 @@
+{
+  "name": "tradeai-stocks",
+  "version": "1.0.0",
+  "description": "Stock trading journal and analytics app",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rasiqr7-gif/TradeAI-stocks.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/rasiqr7-gif/TradeAI-stocks/issues"
+  },
+  "homepage": "https://github.com/rasiqr7-gif/TradeAI-stocks#readme"
+}
